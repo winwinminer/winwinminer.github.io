@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WinWin-Miner · Referral mining family</title>
+  <meta name="description" content="WinWin-Miner is a referral revenue-sharing miner family with no central server and direct-to-pool payouts. PRL GPU client + XMR CPU client. Total fee stays under 1.00% on every tier.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared logo symbol -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="14" fill="#171a20"/>
+      <path d="M12 20 L20 46 L27 30 L32 40 L37 30 L44 46 L52 20" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <div class="shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <a class="brand" href="#top">
+        <svg class="brand-logo" role="img" aria-label="WinWin-Miner"><use href="#logo"/></svg>
+        <span class="brand-text">WinWin-Miner<small>Referral mining family</small></span>
+      </a>
+      <nav>
+        <a class="nav-item" href="#clients"><span class="nav-icon">&gt;_</span>Two clients</a>
+        <a class="nav-item" href="#one-code"><span class="nav-icon">#</span>One code</a>
+        <a class="nav-item" href="#fees"><span class="nav-icon">%</span>Fees &amp; splits</a>
+        <a class="nav-item" href="#split"><span class="nav-icon">↳</span>Revenue split</a>
+        <a class="nav-item" href="#rename"><span class="nav-icon">✎</span>Rename to refer</a>
+        <a class="nav-item" href="#promoters"><span class="nav-icon">$</span>Promoter guide</a>
+        <div class="nav-sep"></div>
+        <a class="nav-item" href="https://github.com/winwinminer/WinWin-Miner-Release/releases/latest" target="_blank" rel="noopener"><span class="nav-icon">↓</span>Releases</a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <!-- Topbar -->
+      <header class="topbar">
+        <a class="brand brand-mobile" href="#top">
+          <svg class="brand-logo" role="img" aria-label="WinWin-Miner"><use href="#logo"/></svg>
+          <span class="brand-text">WinWin-Miner</span>
+        </a>
+        <div class="topbar-right">
+          <a class="pill" href="https://github.com/winwinminer" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </header>
+
+      <main class="page" id="top">
+        <!-- 1. Hero -->
+        <section class="hero">
+          <svg class="hero-logo" role="img" aria-label="WinWin-Miner logo"><use href="#logo"/></svg>
+          <h1 class="motto"><b>W</b>in<b>W</b>in-Miner</h1>
+          <p class="tagline">Miners save<span class="sep">·</span>Referrers earn<span class="sep">·</span>Every tier <span class="accent">&lt; 1.00%</span></p>
+          <p class="intro">
+            WinWin-Miner is a referral revenue-sharing miner family with no central server and direct-to-pool payouts. One lifetime, migration-free multi-coin on-chain registry (on Base) and a shared revenue-split SDK sit underneath; on top, each coin gets its own fully isolated single-file client, so risk never spills across.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/winwinminer/WinWin-Miner-Release/releases/latest" target="_blank" rel="noopener">↓ Download</a>
+            <a class="btn btn-secondary" href="#fees">See fee tiers</a>
+          </div>
+        </section>
+
+        <!-- 2. Stats -->
+        <div class="stats">
+          <div class="panel">
+            <div class="panel-label">Fee cap</div>
+            <div class="big-number">0.95<span class="unit">%</span></div>
+            <div class="stat-sub">No code (default)</div>
+          </div>
+          <div class="panel">
+            <div class="panel-label">Lowest tier</div>
+            <div class="big-number accent">0.70<span class="unit">%</span></div>
+            <div class="stat-sub">Partner code</div>
+          </div>
+          <div class="panel">
+            <div class="panel-label">Typical miner</div>
+            <div class="big-number muted strike">2.00<span class="unit">%</span></div>
+            <div class="stat-sub">Every tier: less than half</div>
+          </div>
+          <div class="panel">
+            <div class="panel-label">Top referrer share</div>
+            <div class="big-number accent">0.55<span class="unit">%</span></div>
+            <div class="stat-sub">Partner, single-level L1</div>
+          </div>
+        </div>
+
+        <!-- 3. Clients -->
+        <section id="clients">
+          <div class="section-head">
+            <h2>Two independent clients</h2>
+            <p>One isolated single-file client per coin, so risk never spills across. One referral code works in both.</p>
+          </div>
+          <div class="two-col">
+            <article class="panel miner-panel">
+              <div class="miner-head">
+                <span class="miner-icon">GPU</span>
+                <div>
+                  <div class="miner-title">WinWin-Miner-PRL</div>
+                  <div class="miner-sub">GPU client · v1.9.0-r11 Tensor Core engine</div>
+                </div>
+              </div>
+              <div class="chips">
+                <span class="chip">WinWin-Miner-PRL.exe</span>
+                <span class="chip">winwin-miner-prl</span>
+              </div>
+              <ul class="miner-points">
+                <li>Ships the latest <code>v1.9.0-r11</code> 8-arch unmasked Tensor Core engine</li>
+                <li>Covers <code>sm_70..sm_120a</code>: V100 / RTX 20 / 30 / 40 / 50 series / A100 / H100 <code>WGMMA</code> / B200 <code>UMMA</code></li>
+                <li>Includes <code>Quad-Local 4x64</code>, <code>Slim3/Ultra</code></li>
+                <li><code>0.05 ms</code> zero-tree proofs, <code>&lt;0.8s</code> auto-tuning</li>
+                <li><code>+nock</code> dual mining</li>
+                <li>One-click .bat pools: <code>kryptex</code> / <code>luckypool</code> / <code>peryn</code></li>
+              </ul>
+              <a class="btn btn-primary btn-wide" href="https://github.com/winwinminer/WinWin-Miner-Release/releases/latest" target="_blank" rel="noopener">Download PRL GPU client</a>
+            </article>
+
+            <article class="panel miner-panel">
+              <div class="miner-head">
+                <span class="miner-icon">CPU</span>
+                <div>
+                  <div class="miner-title">WinWin-Miner-XMR</div>
+                  <div class="miner-sub">Lightweight CPU client · RandomX v1.2.3 (rx/0)</div>
+                </div>
+              </div>
+              <div class="chips">
+                <span class="chip">WinWin-Miner-XMR.exe</span>
+                <span class="chip">winwin-miner-xmr</span>
+              </div>
+              <ul class="miner-points">
+                <li>Statically bundles official <code>RandomX v1.2.3 (rx/0)</code></li>
+                <li>No GPU needed — mine solo on any PC or server</li>
+                <li>Run alongside the PRL GPU client on one machine with <code>--reserve-cpu 2</code></li>
+                <li>One-click .bat pools: <code>supportxmr</code> / <code>c3pool</code></li>
+              </ul>
+              <a class="btn btn-primary btn-wide" href="https://github.com/winwinminer/WinWin-Miner-Release/releases/latest" target="_blank" rel="noopener">Download XMR CPU client</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- 4. One code, whole family -->
+        <section id="one-code">
+          <div class="section-head">
+            <h2>One code, whole family</h2>
+            <p>A promoter needs just one short code. It binds a PRL wallet and an XMR wallet on-chain at once.</p>
+          </div>
+          <div class="panel bind-panel">
+            <div class="bind-text">
+              <p>The short code (e.g. <span class="chip chip-accent">VIP88</span>) lives in the shared multi-coin on-chain registry on Base. It never needs migrating. Codes are 3–12 chars (e.g. <code>VIP88</code>, <code>AAA88</code>).</p>
+              <p>One transaction binds a PRL wallet (<code>prl1...</code>) and an XMR wallet (<code>4.../8...</code>). Whether downline miners run the GPU or CPU client, the share goes straight to the referrer’s wallet for that coin.</p>
+            </div>
+            <div>
+              <div class="bind-visual">
+                <div class="bind-code">
+                  <span class="chip chip-accent">VIP88</span>
+                  <small>Your code</small>
+                </div>
+                <svg class="bind-lines" viewBox="0 0 48 80" fill="none" aria-hidden="true">
+                  <path d="M0 40 C 24 40, 20 16, 48 16" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M0 40 C 24 40, 20 64, 48 64" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="48" cy="16" r="3" fill="#171a20"/>
+                  <circle cx="48" cy="64" r="3" fill="#171a20"/>
+                </svg>
+                <div class="bind-wallets">
+                  <div class="wallet-row"><span class="coin">PRL wallet</span><span class="addr">prl1...</span></div>
+                  <div class="wallet-row"><span class="coin">XMR wallet</span><span class="addr">4.../8...</span></div>
+                </div>
+              </div>
+              <div class="bind-tx">1 on-chain transaction · both coins live</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. Fees -->
+        <section id="fees">
+          <div class="section-head">
+            <h2>Fees &amp; splits</h2>
+            <p>Total fee stays under 1.00% on every tier — less than half the typical 2.00%. Miners and referrers both win.</p>
+          </div>
+          <div class="panel">
+            <figure class="figure">
+              <div class="figure-scroll"><a href="img/fee-tiers.svg" target="_blank" rel="noopener" title="Open full image"><img src="img/fee-tiers.svg" width="1000" height="560" loading="lazy" alt="Fee tiers: no code 0.95%, offline 0-gas code 0.85%, standard 0.80%, gold 0.75%, partner 0.70%, versus a typical 2.00%"></a></div>
+            <p class="figure-hint">← Swipe to see the full image · Tap to open →</p>
+            </figure>
+
+            <div class="fee-block">
+              <h3 class="fee-title">Which tier fits you?</h3>
+              <div class="tier-grid">
+                <div class="tier-card">
+                  <div class="tier-top"><span class="tier-name">No code (default)</span><span class="tier-fee mono">0.95%</span></div>
+                  <div class="tier-meta"><span class="chip chip-outline">None</span><span class="onchain no">No chain needed</span></div>
+                  <p>Casual miners who just download and go</p>
+                </div>
+                <div class="tier-card">
+                  <div class="tier-top"><span class="tier-name">Offline 0-gas code</span><span class="tier-fee mono">0.85%</span></div>
+                  <div class="tier-meta"><span class="chip">R1P-xxxx</span><span class="chip">R1X-xxxx</span><span class="onchain no">No chain needed</span></div>
+                  <p>Any miner — generate in seconds, invite right away</p>
+                </div>
+                <div class="tier-card">
+                  <div class="tier-top"><span class="tier-name">Standard code</span><span class="tier-fee mono">0.80%</span></div>
+                  <div class="tier-meta"><span class="chip">3–12 chars, e.g. AAA88</span><span class="onchain yes">On-chain (Base)</span></div>
+                  <p>Small group owners, new promoters</p>
+                </div>
+                <div class="tier-card">
+                  <div class="tier-top"><span class="tier-name">Gold code</span><span class="tier-fee mono">0.75%</span></div>
+                  <div class="tier-meta"><span class="chip">3–12 chars</span><span class="onchain yes">On-chain (Base)</span></div>
+                  <p>Active community leads, farm agents</p>
+                </div>
+                <div class="tier-card best">
+                  <div class="tier-top"><span class="tier-name">Partner code</span><span class="tier-fee mono">0.70%</span></div>
+                  <div class="tier-meta"><span class="chip chip-accent">3–12 chars, e.g. VIP88</span><span class="onchain yes">On-chain (Base)</span></div>
+                  <p>Top KOLs and major agents (two-level supported)</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="fee-block">
+              <h3 class="fee-title">Tier details</h3>
+              <div class="table-wrap">
+                <table class="emission-table">
+                  <thead>
+                    <tr>
+                      <th>Tier</th>
+                      <th class="num">Total fee</th>
+                      <th class="num">L1 referrer</th>
+                      <th class="num">L2 upline</th>
+                      <th class="num">Dev</th>
+                      <th class="num">Miner keeps</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="tier-name">No code</span><span class="tier-sub">Default</span></td>
+                      <td class="num mono">0.95%</td>
+                      <td class="num mono muted">—</td>
+                      <td class="num mono muted">—</td>
+                      <td class="num mono">0.95%</td>
+                      <td class="num mono">99.05%</td>
+                    </tr>
+                    <tr class="ref-row">
+                      <td><span class="tier-name">Offline 0-gas code</span><span class="tier-sub"><code>--my-ref</code> makes R1P-... / R1X-... instantly</span></td>
+                      <td class="num mono">0.85%</td>
+                      <td class="num mono l1">0.45%</td>
+                      <td class="num mono muted">—</td>
+                      <td class="num mono">0.40%</td>
+                      <td class="num mono">99.15%</td>
+                    </tr>
+                    <tr class="ref-row">
+                      <td><span class="tier-name">Standard code</span><span class="tier-sub">Single-level</span></td>
+                      <td class="num mono">0.80%</td>
+                      <td class="num mono l1">0.50%</td>
+                      <td class="num mono muted">—</td>
+                      <td class="num mono">0.30%</td>
+                      <td class="num mono">99.20%</td>
+                    </tr>
+                    <tr class="ref-row sub">
+                      <td><span class="tier-sub">Two-level</span></td>
+                      <td class="num mono">0.80%</td>
+                      <td class="num mono l1">0.45%</td>
+                      <td class="num mono l2">0.15%</td>
+                      <td class="num mono">0.20%</td>
+                      <td class="num mono">99.20%</td>
+                    </tr>
+                    <tr class="ref-row">
+                      <td><span class="tier-name">Gold code</span><span class="tier-sub">Single-level</span></td>
+                      <td class="num mono">0.75%</td>
+                      <td class="num mono l1">0.50%</td>
+                      <td class="num mono muted">—</td>
+                      <td class="num mono">0.25%</td>
+                      <td class="num mono">99.25%</td>
+                    </tr>
+                    <tr class="ref-row sub">
+                      <td><span class="tier-sub">Two-level</span></td>
+                      <td class="num mono">0.75%</td>
+                      <td class="num mono l1">0.45%</td>
+                      <td class="num mono l2">0.12%</td>
+                      <td class="num mono">0.18%</td>
+                      <td class="num mono">99.25%</td>
+                    </tr>
+                    <tr class="now">
+                      <td><span class="tier-name">Partner code</span><span class="now-badge">Best</span><span class="tier-sub">Single-level</span></td>
+                      <td class="num mono">0.70%</td>
+                      <td class="num mono">0.55%</td>
+                      <td class="num mono">—</td>
+                      <td class="num mono">0.15%</td>
+                      <td class="num mono">99.30%</td>
+                    </tr>
+                    <tr class="now sub">
+                      <td><span class="tier-sub">Two-level (L1 referrer + L2 upline)</span></td>
+                      <td class="num mono">0.70%</td>
+                      <td class="num mono">0.45%</td>
+                      <td class="num mono accent-2">0.10%</td>
+                      <td class="num mono">0.15%</td>
+                      <td class="num mono">99.30%</td>
+                    </tr>
+                    <tr class="baseline">
+                      <td><span class="tier-name muted">Typical miner</span></td>
+                      <td class="num mono">2.00%</td>
+                      <td class="num mono">—</td>
+                      <td class="num mono">—</td>
+                      <td class="num mono">—</td>
+                      <td class="num mono">98.00%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul class="fee-rules">
+                <li>All percentages are shares of the miner’s hashrate. Miner keeps = 100% − Total fee.</li>
+                <li>L1 / L2 / Dev splits are the default on-chain presets. The values in the on-chain registry are final.</li>
+                <li>The contract caps the total fee at 0.95%. Dev minimum is 0.15%.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. Split & downline -->
+        <section id="split">
+          <div class="section-head">
+            <h2>Revenue split &amp; downline</h2>
+            <p>Split by hashrate time slices: the client mines each share straight into the L1 referrer, L2 upline and Dev pool wallets.</p>
+          </div>
+          <figure class="figure">
+            <div class="figure-scroll"><a href="img/referral-split.svg" target="_blank" rel="noopener" title="Open full image"><img src="img/referral-split.svg" width="1000" height="620" loading="lazy" alt="Revenue split and downline: downline miners&#39; hashrate is time-sliced and paid straight to the pool wallets of the L1 referrer, L2 upline and Dev, while the miner keeps nearly all earnings"></a></div>
+            <p class="figure-hint">← Swipe to see the full image · Tap to open →</p>
+            <figcaption>Partner code example: Miner keeps 99.30%. Single-level, the L1 referrer gets 0.55%. Two-level, L1 referrer 0.45% + L2 upline 0.10%. Dev 0.15%.</figcaption>
+          </figure>
+          <div class="split-grid">
+            <div class="feature">
+              <h3>Direct-to-pool payouts</h3>
+              <p>The miner’s client mines each share by time slice straight to the referrer’s pool wallet. The pool settles in real time. Nothing to redistribute.</p>
+            </div>
+            <div class="feature">
+              <h3>No central server, non-custodial</h3>
+              <p>No central server, and no funds ever pass through us. Referral links live only in the on-chain registry.</p>
+            </div>
+            <div class="feature pink">
+              <h3>Two-level referrals</h3>
+              <p>Set an upline when registering a code (<code>--parent</code>). The L2 upline earns an extra share of downline hashrate.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. Rename distribution -->
+        <section id="rename">
+          <div class="section-head">
+            <h2>Rename to refer</h2>
+            <p>Zero setup: rename the file to share your code. Downline miners configure nothing.</p>
+          </div>
+          <figure class="figure">
+            <div class="figure-scroll"><a href="img/rename-distribution.svg" target="_blank" rel="noopener" title="Open full image"><img src="img/rename-distribution.svg" width="1000" height="520" loading="lazy" alt="Rename to refer: rename WinWin-Miner-PRL.exe to WinWin-Miner-PRL-VIP88.exe and WinWin-Miner-XMR.exe to WinWin-Miner-XMR-VIP88.exe, share with downline miners; they double-click the .bat, enter their wallet address, and VIP88 is detected automatically"></a></div>
+            <p class="figure-hint">← Swipe to see the full image · Tap to open →</p>
+          </figure>
+          <ol class="steps">
+            <li class="step">
+              <h3>Rename</h3>
+              <div class="rename-flow">
+                <span class="chip chip-outline">WinWin-Miner-PRL.exe</span>
+                <span class="arrow">→</span>
+                <span class="chip chip-accent">WinWin-Miner-PRL-VIP88.exe</span>
+              </div>
+              <div class="rename-flow" style="margin-top:8px">
+                <span class="chip chip-outline">WinWin-Miner-XMR.exe</span>
+                <span class="arrow">→</span>
+                <span class="chip chip-accent">WinWin-Miner-XMR-VIP88.exe</span>
+              </div>
+            </li>
+            <li class="step">
+              <h3>Share</h3>
+              <p>Share the PRL client in GPU groups and the XMR client in PC &amp; server groups. Browser duplicate suffixes (e.g. <code>" (1)"</code>) are stripped automatically.</p>
+            </li>
+            <li class="step">
+              <h3>Downline runs the .bat</h3>
+              <p>Downline miners double-click the .bat and enter only their own wallet address. <span class="chip chip-accent">VIP88</span> is detected automatically, the fee drops, and the referrer’s share is paid straight to their pool in real time.</p>
+              <div class="chips">
+                <span class="chip">start-prl-kryptex.bat</span>
+                <span class="chip">start-xmr-supportxmr.bat</span>
+              </div>
+            </li>
+          </ol>
+          <p class="panel-note detect-row">Code sources: <code>--ref</code> flag / exe filename / environment variable / <code>referral.txt</code>.</p>
+        </section>
+
+        <!-- 8. Promoters -->
+        <section id="promoters">
+          <div class="section-head">
+            <h2>Promoter guide</h2>
+            <p>On-chain codes (standard / gold / partner) are registered by the team in the Base registry. Any miner can also make an offline 0-gas code in seconds with <code>--my-ref</code>.</p>
+          </div>
+          <div class="panel cmd-list">
+            <div>
+              <p class="cmd-label"><b>On-chain codes</b> · standard / gold / partner</p>
+              <ul class="fee-rules">
+                <li>Registered by the team in the Base registry. One transaction binds your PRL wallet (<code>prl1...</code>), your XMR wallet (<code>4.../8...</code>) and their pools.</li>
+                <li>Partner codes can set an upline (two-level). The L2 upline earns an extra share of downline hashrate.</li>
+                <li>Once registered, codes are public on-chain. The client verifies and reads them at startup — no server involved.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="cmd-label"><b>Offline 0-gas code</b> (Windows <code>&gt;</code>, Linux <code>$</code>) · makes <code>R1P-...</code> / <code>R1X-...</code> instantly (Total fee 0.85%, L1 referrer 0.45%)</p>
+              <div class="cmd"><pre><span class="p">&gt; </span>WinWin-Miner-PRL.exe --my-ref prl1pYOUR_PRL_WALLET</pre><button class="copy-btn" type="button">Copy</button></div>
+              <div class="cmd" style="margin-top:8px"><pre><span class="p">$ </span>./winwin-miner-prl --my-ref prl1pYOUR_PRL_WALLET</pre><button class="copy-btn" type="button">Copy</button></div>
+              <div class="cmd" style="margin-top:8px"><pre><span class="p">&gt; </span>WinWin-Miner-XMR.exe --my-ref 4YOUR_95_CHAR_XMR_WALLET</pre><button class="copy-btn" type="button">Copy</button></div>
+              <div class="cmd" style="margin-top:8px"><pre><span class="p">$ </span>./winwin-miner-xmr --my-ref 4YOUR_95_CHAR_XMR_WALLET</pre><button class="copy-btn" type="button">Copy</button></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. Footer -->
+        <footer class="footer">
+          <div class="footer-links">
+            <a href="https://github.com/winwinminer" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://github.com/winwinminer/WinWin-Miner-Release/releases/latest" target="_blank" rel="noopener">Releases</a>
+          </div>
+          <div>Single-file binaries · No central server · Paid straight to the pool</div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    // Copy-to-clipboard for command blocks (prompt "$ " excluded, line continuations kept).
+    document.querySelectorAll('.cmd').forEach(function (block) {
+      var btn = block.querySelector('.copy-btn');
+      var pre = block.querySelector('pre');
+      btn.addEventListener('click', function () {
+        var text = pre.textContent.replace(/^[$>] /, '');
+        var done = function () {
+          btn.textContent = 'Copied';
+          btn.classList.add('ok');
+          setTimeout(function () { btn.textContent = 'Copy'; btn.classList.remove('ok'); }, 1400);
+        };
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).then(done);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); document.body.removeChild(ta); done();
+        }
+      });
+    });
+
+    // Highlight the nav item of the section in view.
+    var links = document.querySelectorAll('.sidebar .nav-item[href^="#"]');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
+    }
+  </script>
+</body>
+</html>
